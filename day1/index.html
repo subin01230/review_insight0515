@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>  
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* CSS 작성 영역 */
+        /* 1. CSS 기본 구조 */
+        /*
+            선택자 {
+                스타일속성명 : 값;
+                스타일속성명 : 값;
+                ...
+            }
+        */
+        a{
+            color: blue;
+            text-decoration: none;
+        }
+
+        /* 2. id 선택자(#) : 특정한 요소를 선택 */
+        #naver{
+            color: green;
+        }
+        #daum{
+            color: red;
+        }
+
+        /* 3. class 선택자(.) : 특정한 요소를 선택, 고유한 스타일을 적용할 때 사용*/
+        .nav-item{
+            color: orange;
+        }
+    </style>
+</head>
+<body>
+    <!--
+        주석: ctrl + / 단축키. 코드 설명을 작성하는 기능
+        
+        HTML이란? -> 웹 문서의 구조를 만들고 정보를 출력하기 위한 언어
+        태그(tag)란 -> '<></>' or '<>'로 표현 ex) h1, p, div, img 등
+        속성(attribute)란 -> 태그에 스타일, 참조 등 관련 값을 설정하는 역할. 추가 정보, 태그 안에 작성
+        요소(element)란 -> <시작태그>컨텐츠</끝태그> 를 부르는 명칭. 태그 안에 있는 모든 컨텐츠. """<a href="https://www.google.com/">""" 태그와 그 안의 내용을 모두 포함하는 개념
+    -->
+    <a href="https://www.google.com/">구글</a>
+    <a id="naver" href="https://www.naver.com/">네이버</a>
+    <a id="daum" href="https://www.daum.net/">다음</a>
+
+    <img src="" alt="" srcset="">
+    <!--
+        alt: 이미지가 무엇인지 설명하는 문구
+        src: 이미지 주소
+        srcset: 반응형 이미지 주소. 화면 크기에 따라 다른 이미지를 보여줄 때 사용
+
+        <a href="http://" target="_blank" rel="noopener noreferrer"></a>
+        target="_blank": 링크를 새 탭에서 열 때 사용
+        rel="noopener noreferrer": 보안과 성능을 위해 target="_blank"와 함께 사용되는 속성
+    -->
+
+
+    <ol>
+        <li class="nav-item">HTML</li>
+        <li class="nav-item">CSS</li>
+        <li class="nav-item">JavaScript</li>
+    </ol>
+    
+    <!-- js 영역 -->
+    <script src="./js/exam.js"></script>
+
+
+</body>
+</html>

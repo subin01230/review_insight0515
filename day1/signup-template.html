@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <!-- 설명: 한글 표시를 위해 UTF-8을 사용합니다. -->
+  <meta charset="UTF-8">
+
+  <!-- 설명: 모바일에서도 화면이 알맞게 보이도록 합니다. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./css/style.css">
+
+  <title>회원가입</title>
+</head>
+
+<body>
+  <!-- 실습 흐름: 로그인보다 입력 항목이 많다는 점을 먼저 설명합니다. -->
+  <main>
+    <section>
+      <!-- 실습 1: 페이지 제목을 작성합니다. 예: 회원가입 -->
+      <h1>회원가입</h1>
+
+      <!-- 실습 2: 회원 정보를 입력하라는 안내 문구를 작성합니다. -->
+      <p>회원 정보를 입력해주세요.</p>
+
+      <form>
+        <div>
+          <!-- 실습 3: 이름 입력 영역을 완성합니다. -->
+          <label for="userName">이름</label>
+          <input id="userName" type="text" placeholder="이름을 입력하세요.">
+        </div>
+
+        <div>
+          <!-- 실습 4: 이메일 입력 영역을 완성합니다. type="email"을 확인합니다. -->
+          <label for="userEmail">이메일 라벨</label>
+          <input id="userEmail" type="email" placeholder="이메일을 입력하세요.">
+        </div>
+
+        <div>
+          <!-- 실습 5: 전화번호 입력 영역을 완성합니다. type="tel"을 확인합니다. -->
+          <label for="userPhone">전화번호</label>
+          <input id="userPhone" type="tel" placeholder="전화번호를 입력하세요.">
+        </div>
+
+        <div>
+          <!-- 실습 6: 성별 선택 영역을 완성합니다. select는 여러 선택지 중 하나를 고를 때 사용합니다. -->
+          <label for="userGender">성별</label>
+          <select id="userGender">
+            <!-- 첫 option은 아직 선택하지 않은 상태를 표현합니다. -->
+            <option value="">선택</option>
+
+
+            <!-- 아래 option들은 사용자가 선택할 수 있는 항목입니다. -->
+            <option value="남성">남성</option>
+            <option value="여성">여성</option>
+            <option value="선택 안 함">선택안함</option>
+          </select>
+        </div>
+
+        <div>
+          <!-- 실습 7: 비밀번호 입력 영역을 완성합니다. -->
+          <label for="userPw">비밀번호</label>
+          <input id="userPw" type="password" placeholder="비밀번호를 입력하세요.">
+        </div>
+
+        <div>
+          <!-- 실습 8: 비밀번호 확인 입력 영역을 완성합니다. -->
+          <label for="userPwCheck">비밀번호 확인</label>
+          <input id="userPwCheck" type="password" placeholder="비밀번로 확인">
+        </div>
+
+        <div>
+          <!-- 실습 9: 체크박스는 동의 여부처럼 체크/미체크를 표현합니다. -->
+          <input id="agree" type="checkbox">
+          <label for="agree">약관 동의함</label>
+        </div>
+
+        <!-- 실습 10: 회원가입 버튼 문구를 작성합니다. -->
+        <button type="button">회원가입</button>
+      </form>
+    </section>
+  </main>
+  <script src="./js/script.js"></script>
+</body>
+
+</html>

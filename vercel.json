@@ -1,0 +1,23 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "day3/server.js",
+      "use": "@vercel/node"
+    },
+    {
+      "src": "day3/public/**/*",
+      "use": "@vercel/static"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/api/(.*)",
+      "dest": "/day3/server.js"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/day3/public/$1"
+    }
+  ]
+}
